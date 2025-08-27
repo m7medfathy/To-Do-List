@@ -1,0 +1,136 @@
+/* styles.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Rubik', sans-serif;
+  background: radial-gradient(circle at top left, #1f1c2c, #928dab);
+  color: white;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 15px;
+}
+
+.title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  color: #d6b4fc;
+  margin-bottom: 40px;
+}
+
+.task-form {
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.task-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.task-form input,
+.task-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  background: #fff;
+}
+
+.task-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.task-form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #9b59b6, #e91e63);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.task-form button:hover {
+  background: linear-gradient(to right, #8e44ad, #d81b60);
+}
+
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.task-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+  transform: scale(1.02);
+}
+
+.task-card h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  color: #ffe082;
+  margin-bottom: 10px;
+}
+
+.task-card p {
+  font-size: 0.9rem;
+  color: #e0e0e0;
+  margin-bottom: 15px;
+}
+
+.task-card .actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.task-card .actions button {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.task-card .actions .edit {
+  background-color: #fbc02d;
+  color: black;
+}
+
+.task-card .actions .edit:hover {
+  background-color: #f9a825;
+}
+
+.task-card .actions .delete {
+  background-color: #e53935;
+  color: white;
+}
+
+.task-card .actions .delete:hover {
+  background-color: #c62828;
+}

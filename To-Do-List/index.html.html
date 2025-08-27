@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧠 TaskCraft | Your Smart To-Do</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Rubik&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🚀 TaskCraft</h1>
+
+    <div class="task-form glass">
+      <label for="title">Task Title</label>
+      <input id="title" type="text" placeholder="Create New Task" />
+
+      <label for="description">Description</label>
+      <textarea id="description" placeholder="The Details of your Task"></textarea>
+
+      <button onclick="createTask()">➕ Create Task</button>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
